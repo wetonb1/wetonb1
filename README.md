@@ -47,7 +47,15 @@ ___
 
 ## Contato · Contact
 
-> [!TIP]
-> Instagram: [@nunesballlzac](https://instagram.com/nunesballlzac) · E-mail: nunesbalzac@gmail.com
+<div align="center">
 
-<img src="img/rodape.png" alt="Figura encapuzada sob chuva, feita de pixels, com o nome wetonb1" width="100%">
+<a href="https://instagram.com/nunesballlzac"><img src="https://img.shields.io/badge/INSTAGRAM-%40nunesballlzac-262622?style=for-the-badge&logo=instagram&logoColor=D6D6D6" alt="Instagram @nunesballlzac"></a>
+<a href="https://github.com/wetonb1"><img src="https://img.shields.io/badge/GITHUB-wetonb1-262622?style=for-the-badge&logo=github&logoColor=D6D6D6" alt="GitHub wetonb1"></a>
+<a href="mailto:nunesbalzac@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-nunesbalzac%40gmail.com-262622?style=for-the-badge&logo=gmail&logoColor=D6D6D6" alt="E-mail nunesbalzac@gmail.com"></a>
+
+</div>
+
+> [!TIP]
+> Fale comigo por qualquer rede acima. · Reach me on any of the networks above.
+
+<img src="img/rodape.png" alt="Figura encapuzada sob chuva, feita de pixels" width="100%">
